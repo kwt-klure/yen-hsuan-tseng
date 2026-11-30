@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yen-hsuan Tseng", "alternateName": "曾彥暄", "jobTitle": "Statistician", "url": "https://kwt-klure.github.io/yen-hsuan-tseng/", "address": {"@type": "PostalAddress", "addressLocality": "Taichung", "addressCountry": "TW"}, "sameAs": ["https://orcid.org/0009-0009-3026-5126", "https://scholar.google.com/citations?user=7Omj42AAAAAJ", "https://arxiv.org/a/0009-0009-3026-5126"]}}</script>
 <script src="../figure.js" defer></script>
@@ -31,7 +33,7 @@
 <main>
 <article class="zh" lang="zh-Hant">
   <div class="cover"><div class="wrap">
-    <h1><span class="name">曾彥暄</span>在台中做統計。</h1>
+    <h1><span class="name">曾彥暄</span>在台中做統計研究。</h1>
     <p class="fields">統計・網路推論與 AI 評測</p>
     <p class="lead">他研究資料能把一個問題回答到哪裡，也證明它從哪裡開始答不出來。</p>
     <p class="ways"><a href="research/">看他的研究</a> <a href="ask/">帶一個問題來</a></p>
@@ -41,7 +43,7 @@
 
   <div class="wrap">
   <div class="part first">
-    <h2>一份學校名冊</h2>
+    <h2>誰認識誰？</h2>
     <div class="with-figure">
       <div class="stack">
         <p class="question">想像你手上有一份學校名冊。每個學生都告訴你，自己在各班分別認識幾個人，卻沒有一個人寫下朋友的名字。你有沒有可能光看這些數目，就確定某兩個學生認識？</p>
@@ -95,15 +97,22 @@
       <ol class="papers">
         <li><span class="year">2026</span>
           <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
+            <p>只有一部分人受訪時，把同一組裡兩個沒受訪的人的連線互換，觀測到的連線和人數，分布可以完全不變，外溢效果（spillover）的斜率卻可能從 +2 變成 −2。這篇給了一個確切的判斷方法，看正負號在這些互換下會不會翻轉。</p>
+            <p class="meta">arXiv:2611.35560</p>
+
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
             <h3 lang="en"><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
-            <p>先找出哪些配對光看數字就能確定，再用剩下的配對來檢驗模型。</p>
+            <p>替模型打分數以前，先問有多少答案，問卷早就給了。</p>
             <p class="meta">arXiv:2611.19924</p>
             
           </div></li>
         <li><span class="year">2026</span>
           <div class="stack-s">
-            <h3 lang="en"><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
-            <p>在兩個社群的模型裡，他證明了在給定的社群組成下，符合什麼條件，才能從這些數字一致地（uniformly）還原連線機率。條件不成立時，只靠這些數字，任何方法都沒辦法一致地還原。</p>
+            <h3 lang="en"><a href="https://arxiv.org/abs/2609.07077">Identifiable link probabilities from aggregated relational data: when does one network suffice?</a></h3>
+            <p>就算這些數字的聯合分布能識別每一對的連線機率，只看一張網路，還是可能沒辦法一致估計（consistent estimation）。在兩個社群一樣大的模型裡，他證明了各組偏差給定時，符合什麼條件才做得到，而且對所有符合的社群分配都成立（uniformly）。條件不成立時，只靠這些數字，任何方法都做不到。</p>
             <p class="meta">arXiv:2609.07077</p>
             
           </div></li>

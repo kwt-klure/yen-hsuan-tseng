@@ -13,6 +13,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yen-hsuan Tseng", "alternateName": "曾彥暄", "jobTitle": "Statistician", "url": "https://kwt-klure.github.io/yen-hsuan-tseng/", "address": {"@type": "PostalAddress", "addressLocality": "Taichung", "addressCountry": "TW"}, "sameAs": ["https://orcid.org/0009-0009-3026-5126", "https://scholar.google.com/citations?user=7Omj42AAAAAJ", "https://arxiv.org/a/0009-0009-3026-5126"]}}</script>
 <script src="figure.js" defer></script>
@@ -41,7 +43,7 @@
 
   <div class="wrap">
   <div class="part first">
-    <h2>A school roster</h2>
+    <h2>Who knows whom?</h2>
     <div class="with-figure">
       <div class="stack">
         <p class="question">Suppose you have a school roster. Every student tells you how many people they know in each class. Nobody names a friend. Can you still tell, with certainty, that two particular students know each other?</p>
@@ -95,15 +97,22 @@
       <ol class="papers">
         <li><span class="year">2026</span>
           <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
+            <p>When only some people answer, swapping the links of two people in the same group who didn't answer can leave the distribution of every observed link and count unchanged, yet flip the spillover slope from +2 to −2. The paper gives an exact test for when the sign stays the same across those swaps.</p>
+            <p class="meta">arXiv:2611.35560</p>
+
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
             <h3><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
-            <p>It works out which pairs the counts already settle, then tests models on the pairs that are left.</p>
+            <p>Before giving a model credit for reconstructing a network, he asks how much of the answer the questionnaire has already supplied.</p>
             <p class="meta">arXiv:2611.19924</p>
             
           </div></li>
         <li><span class="year">2026</span>
           <div class="stack-s">
-            <h3><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
-            <p>In a two-community model, he proved exactly when link probabilities can be recovered uniformly from the counts at a given community composition. When that condition fails, no method can recover them uniformly from the counts alone.</p>
+            <h3><a href="https://arxiv.org/abs/2609.07077">Identifiable link probabilities from aggregated relational data: when does one network suffice?</a></h3>
+            <p>Even when the joint distribution of the counts identifies every pair's link probability, one network may not be enough to estimate those probabilities consistently. In a model with two equally sized communities, he proved exactly when it is, uniformly over community assignments with the given group imbalances. When that condition fails, no method can do it from the counts alone.</p>
             <p class="meta">arXiv:2609.07077</p>
             
           </div></li>
