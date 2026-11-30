@@ -44,6 +44,7 @@
         <h3 lang="en"><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
         <p class="meta">arXiv:2611.19924</p>
         <dl><dt>誰會想讀</dt><dd>要替網路還原的結果打分數，想先知道有多少早就被數字決定了的人。</dd></dl>
+        <p>先找出哪些配對光看數字就能確定，再用剩下的配對來檢驗模型。</p>
         <p>在主要的模擬裡，他拿數字還定不下來的那些配對來比誰排得好。把所有符合數字的網路看得一樣重，平均比直接用兩種模型的分數好。後來在同一批模擬網路上又做了事後分析（post hoc）：改用環狀模型（circular model）估出的勝算（odds）替符合數字的網路加權，跟這個模型的比較就反過來了。</p>
         <ul class="links">
           <li><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility/tree/main/count-constraints">程式和資料</a></li>
@@ -57,16 +58,16 @@
         <p>在兩個社群、訊號微弱、固定而且已知的模型裡，這篇找出了在給定的社群組成下，能一致地（uniformly）還原連線機率的確切條件。條件是把兩件事加起來：各組往其中一個社群偏了多少，還有人分組分得多細。當這個總和沒有上限地變大時，才還原得了。</p>
       </li>
       <li class="work">
-        <h3 lang="en"><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
-        <p class="meta">arXiv:2501.10675</p>
-        <dl><dt>誰會想讀</dt><dd>要用同一批數字還原網路，正在選方法的人。</dd></dl>
-        <p>這個比較把三個目標分開：實際存在的連線、背後的機率，還有模型的參數。程式和存好的結果附在 arXiv 的論文裡。</p>
-      </li>
-      <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
         <p class="meta">arXiv:2608.27599</p>
         <dl><dt>誰會想讀</dt><dd>想用各組的人數，看看除了每個人有多活躍，兩組之間還有沒有別的關聯的人。</dd></dl>
         <p>這個檢定拿總人數一樣多的受訪者來比。設計再多符合一些條件時，只有一張網路也能做保守的推論。</p>
+      </li>
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
+        <p class="meta">arXiv:2501.10675</p>
+        <dl><dt>誰會想讀</dt><dd>要用同一批數字還原網路，正在選方法的人。</dd></dl>
+        <p>這個比較把三個目標分開：實際存在的連線、背後的機率，還有模型的參數。程式和存好的結果附在 arXiv 的論文裡。</p>
       </li>
       <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
@@ -80,7 +81,9 @@
   <div class="part">
     <h2>程式和資料</h2>
     <div class="stack">
-    <p><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">ard-reconstruction-reproducibility</a> 放了兩份研究的重現材料：<i lang="en">Count Constraints and Conditional Benchmarks</i>，以及 <i lang="en">Edge Ranking and Probability Estimation from Roster-Based Aggregated Relational Data</i>。裡面的網路資料全都是合成的。</p>
+    <p><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">ard-reconstruction-reproducibility</a> 放了 <i lang="en">Count Constraints and Conditional Benchmarks</i> 的重現材料。</p>
+    <p><i lang="en">Recovering Unobserved Network Links</i> 的程式和存好的結果，<a href="https://arxiv.org/src/2501.10675v3/anc">附在 arXiv 的論文裡</a>，用的是四張網路。上面的 repo 裡還有一份<a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility/tree/9fa2b75305216b279cb03501c0d7a56b653a3ae8">後續擴充實驗</a>，用了四十張。</p>
+    <p>這些網路資料全都是合成的。</p>
     </div>
   </div>
   </div>
