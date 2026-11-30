@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>研究｜曾彥暄 Yen-hsuan Tseng</title>
+<meta name="description" content="曾彥暄的論文、程式和資料，還有每一篇誰會想讀。">
+<link rel="canonical" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/research/">
+<link rel="alternate" hreflang="en" href="https://kwt-klure.github.io/yen-hsuan-tseng/research/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/research/">
+<link rel="alternate" hreflang="x-default" href="https://kwt-klure.github.io/yen-hsuan-tseng/research/">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="band"><header class="running-head wrap">
+  <a class="home-link" href="../">曾彥暄</a>
+  <nav aria-label="頁面">
+    <a href="./" aria-current="page">研究</a>
+    <a href="../ask/">帶一個問題來</a>
+    <a href="../about/">關於他</a>
+  </nav>
+  <a class="lang" href="../../research/" hreflang="en" lang="en">English</a>
+</header></div>
+
+<main>
+<article class="zh" lang="zh-Hant">
+  <div class="wrap">
+
+  <div class="stack intro">
+    <h1>研究</h1>
+    <p>每一篇都寫了誰會想讀。</p>
+    
+  </div>
+
+  <div class="part">
+    <h2>論文</h2>
+    <div class="stack">
+    <ol class="works">
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
+        <p class="meta">arXiv:2611.19924</p>
+        <dl><dt>誰會想讀</dt><dd>要替網路還原的結果打分數，想先知道有多少早就被數字決定了的人。</dd></dl>
+        <p>在主要的模擬裡，他拿數字還定不下來的那些配對來比誰排得好。把所有符合數字的網路看得一樣重，平均比直接用兩種模型的分數好。在後續分析裡，改用環狀模型（circular model）估出的機率替這些網路加權，跟這個模型的比較就反過來了。</p>
+        <ul class="links">
+          <li><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility/tree/main/count-constraints">程式和資料</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24245598">永久存檔的版本</a></li>
+        </ul>
+      </li>
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
+        <p class="meta">arXiv:2609.07077</p>
+        <dl><dt>誰會想讀</dt><dd>研究從部分的網路資料能還原多少的人，還有正在決定問卷要問什麼的人。</dd></dl>
+        <p>在兩個社群、訊號微弱、固定而且已知的模型裡，這篇找出了在給定的社群組成下，能一致地（uniformly）還原連線機率的確切條件。條件是把兩件事加起來：各組往其中一個社群偏了多少，還有人分組分得多細。當這個總和沒有上限地變大時，才還原得了。</p>
+      </li>
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
+        <p class="meta">arXiv:2501.10675</p>
+        <dl><dt>誰會想讀</dt><dd>要用同一批數字還原網路，正在選方法的人。</dd></dl>
+        <p>這個比較把三個目標分開：實際存在的連線、背後的機率，還有模型的參數。程式和存好的結果附在 arXiv 的論文裡。</p>
+      </li>
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
+        <p class="meta">arXiv:2608.27599</p>
+        <dl><dt>誰會想讀</dt><dd>想用各組的人數，看看除了每個人有多活躍，兩組之間還有沒有別的關聯的人。</dd></dl>
+        <p>這個檢定拿總人數一樣多的受訪者來比。設計再多符合一些條件時，只有一張網路也能做保守的推論。</p>
+      </li>
+      <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
+        <p class="meta">arXiv:2501.14820</p>
+        <dl><dt>誰會想讀</dt><dd>想用發電廠資料的實例，認識 inverse Gaussian 分布的人。</dd></dl>
+      </li>
+    </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>程式和資料</h2>
+    <div class="stack">
+    <p><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">ard-reconstruction-reproducibility</a> 放了兩份研究的重現材料：<i lang="en">Count Constraints and Conditional Benchmarks</i>，以及 <i lang="en">Edge Ranking and Probability Estimation from Roster-Based Aggregated Relational Data</i>。裡面的網路資料全都是合成的。</p>
+    </div>
+  </div>
+  </div>
+</article>
+</main>
+
+<footer class="zh"><div class="wrap">
+  <p>曾彥暄，台灣台中</p>
+</div></footer>
+</body>
+</html>

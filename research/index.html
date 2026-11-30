@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Research | Yen-hsuan Tseng</title>
+<meta name="description" content="Papers, code and data by Yen-hsuan Tseng, and who might want to read each paper.">
+<link rel="canonical" href="https://kwt-klure.github.io/yen-hsuan-tseng/research/">
+<link rel="alternate" hreflang="en" href="https://kwt-klure.github.io/yen-hsuan-tseng/research/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/research/">
+<link rel="alternate" hreflang="x-default" href="https://kwt-klure.github.io/yen-hsuan-tseng/research/">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="band"><header class="running-head wrap">
+  <a class="home-link" href="../">Yen-hsuan Tseng</a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Research</a>
+    <a href="../ask/">Bring us a question</a>
+    <a href="../about/">About</a>
+  </nav>
+  <a class="lang" href="../zh/research/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+</header></div>
+
+<main>
+<article class="en" lang="en">
+  <div class="wrap">
+
+  <div class="stack intro">
+    <h1>Research</h1>
+    <p>Each one says who might want to read it.</p>
+    
+  </div>
+
+  <div class="part">
+    <h2>Papers</h2>
+    <div class="stack">
+    <ol class="works">
+      <li class="work">
+        <h3><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
+        <p class="meta">arXiv:2611.19924</p>
+        <dl><dt>For</dt><dd>Anyone who scores a network reconstruction and wants to know how much of it the counts had already settled.</dd></dl>
+        <p>It works out which pairs the counts already settle, then tests models on the pairs that are left.</p>
+        
+        <p>In the main simulation, he compared rankings of the pairs the counts had left open. Giving every compatible network equal weight did better, on average, than the direct scores from two fitted models. In a follow-up, weighting those networks with the circular model's fitted probabilities reversed that model's comparison.</p>
+        <ul class="links">
+          <li><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility/tree/main/count-constraints">Code and data</a></li>
+          <li><a href="https://doi.org/10.5281/zenodo.24245598">Archived version</a></li>
+        </ul>
+        
+      </li>
+      <li class="work">
+        <h3><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
+        <p class="meta">arXiv:2609.07077</p>
+        <dl><dt>For</dt><dd>People who study what can be recovered from partial network data, and people deciding what a survey should ask.</dd></dl>
+        <p>In a two-community model with a fixed, known, weak signal, the paper gives the exact condition for recovering link probabilities uniformly at a given community composition. The condition adds two things: how far the groups tilt toward one community or the other, and how finely people are divided into groups. Recovery is possible exactly when that sum grows without bound.</p>
+      </li>
+      <li class="work">
+        <h3><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
+        <p class="meta">arXiv:2501.10675</p>
+        <dl><dt>For</dt><dd>People choosing between methods for reconstructing a network from the same counts.</dd></dl>
+        <p>The comparison separates three targets: the ties that exist, the probabilities behind them, and the parameters of a model. The code and saved results come with the arXiv paper.</p>
+      </li>
+      <li class="work">
+        <h3><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
+        <p class="meta">arXiv:2608.27599</p>
+        <dl><dt>For</dt><dd>People who use counts to ask whether two groups are linked by more than how active each person is.</dd></dl>
+        <p>The test compares respondents with the same total. Under further design conditions, it also supports conservative inference from a single network.</p>
+      </li>
+      <li class="work">
+        <h3><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
+        <p class="meta">arXiv:2501.14820</p>
+        <dl><dt>For</dt><dd>Readers who want to learn the inverse Gaussian distribution through a worked example with power-plant data.</dd></dl>
+      </li>
+    </ol>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>Code and data</h2>
+    <div class="stack">
+    <p><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">ard-reconstruction-reproducibility</a> has replication materials for two studies: <i>Count Constraints and Conditional Benchmarks</i>, and <i>Edge Ranking and Probability Estimation from Roster-Based Aggregated Relational Data</i>. All the network data in it are synthetic.</p>
+    
+    </div>
+  </div>
+  </div>
+</article>
+</main>
+
+<footer class="en"><div class="wrap">
+  <p>Yen-hsuan Tseng, Taichung, Taiwan</p>
+</div></footer>
+</body>
+</html>

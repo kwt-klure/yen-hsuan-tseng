@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yen-hsuan Tseng, Statistician</title>
+<meta name="description" content="Yen-hsuan Tseng is a statistician in Taichung, Taiwan. He works on network inference and AI evaluation.">
+<link rel="canonical" href="https://kwt-klure.github.io/yen-hsuan-tseng/">
+<link rel="alternate" hreflang="en" href="https://kwt-klure.github.io/yen-hsuan-tseng/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/">
+<link rel="alternate" hreflang="x-default" href="https://kwt-klure.github.io/yen-hsuan-tseng/">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yen-hsuan Tseng", "alternateName": "曾彥暄", "jobTitle": "Statistician", "url": "https://kwt-klure.github.io/yen-hsuan-tseng/", "address": {"@type": "PostalAddress", "addressLocality": "Taichung", "addressCountry": "TW"}, "sameAs": ["https://orcid.org/0009-0009-3026-5126", "https://scholar.google.com/citations?user=7Omj42AAAAAJ", "https://arxiv.org/a/0009-0009-3026-5126"]}}</script>
+<script src="figure.js" defer></script>
+</head>
+<body>
+<div class="band"><header class="running-head wrap">
+  <a class="home-link" href="./">Yen-hsuan Tseng</a>
+  <nav aria-label="Pages">
+    <a href="research/">Research</a>
+    <a href="ask/">Bring us a question</a>
+    <a href="about/">About</a>
+  </nav>
+  <a class="lang" href="zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+</header></div>
+
+<main>
+<article class="en" lang="en">
+  <div class="cover"><div class="wrap">
+    <h1><span class="name">Yen-hsuan Tseng</span> is a statistician in Taichung, Taiwan.</h1>
+    <p class="fields">Statistics · Network Inference &amp; AI Evaluation</p>
+    <p class="lead">He studies how far data can answer a question, and proves where the answers stop.</p>
+    <p class="ways"><a href="research/">Read the research</a> <a href="ask/">Bring us a question</a></p>
+    <p class="imprint">M.A. in Economics, National Taiwan University. Selected for Google Antigravity for Science (2026–27).</p>
+    
+  </div></div>
+
+  <div class="wrap">
+  <div class="part first">
+    <h2>A school roster</h2>
+    <div class="with-figure">
+      <div class="stack">
+        <p class="question">Suppose you have a school roster. Every student tells you how many people they know in each class. Nobody names a friend. Can you still tell, with certainty, that two particular students know each other?</p>
+        
+        <p>Sometimes you can. In Figure 1, each student says how many students they know in the other class. For eight of the sixteen pairs between the classes, these numbers already settle the answer: some must know each other, and some can't. Which eight?</p>
+        <p>In one simulation with forty people in eight groups and relatively few ties, Tseng found that the counts alone determined, on average, <a href="https://arxiv.org/abs/2611.19924">35.6%</a> of the ties that actually existed.</p>
+        
+        <p>To see what a model could add, Tseng then tested how well it ranked the pairs the counts had left unresolved.</p>
+        
+      </div>
+    <figure class="game" id="figure-1" data-strings="en">
+      <table class="roll">
+        <caption hidden>Class 1 in rows, class 2 in columns. Each student's number is how many students they know in the other class.</caption>
+        <thead>
+          <tr><td></td>
+            <th scope="col" data-name="Emil" data-count="3">Emil <span class="says">says 3</span></th>
+            <th scope="col" data-name="Fay" data-count="3">Fay <span class="says">says 3</span></th>
+            <th scope="col" data-name="Gus" data-count="1">Gus <span class="says">says 1</span></th>
+            <th scope="col" data-name="Hana" data-count="1">Hana <span class="says">says 1</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row" data-name="Ada" data-count="3">Ada <span class="says">says 3</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="Ben" data-count="3">Ben <span class="says">says 3</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="Cem" data-count="1">Cem <span class="says">says 1</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="Dora" data-count="1">Dora <span class="says">says 1</span></th><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="status" aria-live="polite">Knowing each other goes both ways. Click a square to say two students know each other, and click again to undo it. Four networks match all eight numbers. Can you find one?</p>
+      <div class="answer">
+        <ul class="legend">
+          <li><span class="cell" data-mark="yes"></span><span><span class="n-yes">4</span> pairs must know each other</span></li>
+          <li><span class="cell" data-mark="no"></span><span><span class="n-no">4</span> pairs can't know each other</span></li>
+          <li><span class="cell" data-mark="open"></span><span><span class="n-open">8</span> pairs could go either way</span></li>
+        </ul>
+        <p class="reason" aria-live="polite">Suppose Ada and Emil don't know each other. Ada says 3, so Ada must know Fay, Gus and Hana. Gus and Hana each say 1, so Ada is the only one they know in the other class. That leaves Ben with at most Emil and Fay, but Ben says 3. So Ada and Emil must know each other.</p>
+        <p class="source">Click any square to see why.</p>
+      </div>
+      <ol class="found" aria-label="Networks found"></ol>
+      <div class="actions">
+        <button type="button" class="clear">Clear</button>
+        <button type="button" class="reveal">Show what they share</button>
+      </div>
+      <figcaption><b>Figure 1.</b> Two classes of four students. Under each name is how many students that student knows in the other class. Adapted from Figure 1 of <a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks</a>, with made-up names. <span>Iris picked the example and checked it by going through every possible network. Claire made it interactive.</span></figcaption>
+    </figure>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>Papers</h2>
+    <div class="stack">
+      <ol class="papers">
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
+            <p>It works out which pairs the counts already settle, then tests models on the pairs that are left.</p>
+            <p class="meta">arXiv:2611.19924</p>
+            
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
+            <p>In a two-community model, he proved exactly when link probabilities can be recovered uniformly from the counts at a given community composition. When that condition fails, no method can recover them uniformly from the counts alone.</p>
+            <p class="meta">arXiv:2609.07077</p>
+            
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
+            <p>A test of whether two groups are linked by more than how active each person is.</p>
+            <p class="meta">arXiv:2608.27599</p>
+            
+          </div></li>
+        <li><span class="year">2025</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
+            <p>In a synthetic experiment, two methods got the same roster and the same counts. One ranked the ties that existed better. The other had lower error for the probabilities behind them.</p>
+            <p class="meta">arXiv:2501.10675</p>
+            
+          </div></li>
+        <li><span class="year">2025</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
+            <p>An introduction to the inverse Gaussian distribution, using power-plant data as an example.</p>
+            <p class="meta">arXiv:2501.14820</p>
+            
+          </div></li>
+      </ol>
+      <p><a href="research/">Who each paper is for, with code and data →</a></p>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>Bring us a question</h2>
+    <div class="stack">
+      <p>An analysis, a paper, a survey plan or an AI answer can sound right and still be wrong. If you aren't sure about one, or all you have so far is a question, you can bring it to us.</p>
+      <ul class="questions">
+        <li>Can I trust this result?</li>
+        <li>Can my data answer this question?</li>
+        <li>Does this test measure what I want to know?</li>
+        <li>Can other people see why it's true, and why it matters?</li>
+        <li>What if I don't know what to ask yet?</li>
+      </ul>
+      <p><a href="ask/">How we work on a question</a></p>
+      
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>Background</h2>
+    <dl class="facts">
+      <div><dt>Education</dt><dd>He holds an M.A. in Economics from National Taiwan University, where he had earlier advanced to Ph.D. candidacy. His master's thesis, on reconstructing networks from group-level counts, grew into his current network research.</dd></div>
+      <div><dt>AI evaluation</dt><dd>He designs and reviews tests for AI coding agents, and has completed more than a hundred structured reviews of software and machine-learning tasks. He looks for answers that sound right but aren't.</dd></div>
+      <div><dt>Selected for</dt><dd>Google Antigravity for Science (2026–27)</dd></div>
+      <div><dt>Languages</dt><dd>Chinese, English and German</dd></div>
+      <div><dt>More</dt><dd><a href="about/">About him</a></dd></div>
+    </dl>
+  </div>
+
+  <div class="part">
+    <h2>Contact</h2>
+    <div class="stack">
+      <p>Email: <a href="mailto:kimozy@gmail.com">kimozy@gmail.com</a></p>
+      <ul class="links">
+        <li><a href="https://arxiv.org/a/0009-0009-3026-5126">arXiv</a></li>
+        <li><a href="https://scholar.google.com/citations?user=7Omj42AAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0009-3026-5126">ORCID</a></li>
+        <li><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">Code on GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  </div>
+</article>
+</main>
+
+<footer class="en"><div class="wrap">
+  <p>Yen-hsuan Tseng, Taichung, Taiwan</p>
+</div></footer>
+</body>
+</html>

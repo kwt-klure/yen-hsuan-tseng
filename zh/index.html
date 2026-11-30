@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>曾彥暄 Yen-hsuan Tseng｜統計研究</title>
+<meta name="description" content="曾彥暄在台中做統計研究，主要做網路推論和 AI 評測。">
+<link rel="canonical" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/">
+<link rel="alternate" hreflang="en" href="https://kwt-klure.github.io/yen-hsuan-tseng/">
+<link rel="alternate" hreflang="zh-Hant" href="https://kwt-klure.github.io/yen-hsuan-tseng/zh/">
+<link rel="alternate" hreflang="x-default" href="https://kwt-klure.github.io/yen-hsuan-tseng/">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Noto+Serif+TC:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yen-hsuan Tseng", "alternateName": "曾彥暄", "jobTitle": "Statistician", "url": "https://kwt-klure.github.io/yen-hsuan-tseng/", "address": {"@type": "PostalAddress", "addressLocality": "Taichung", "addressCountry": "TW"}, "sameAs": ["https://orcid.org/0009-0009-3026-5126", "https://scholar.google.com/citations?user=7Omj42AAAAAJ", "https://arxiv.org/a/0009-0009-3026-5126"]}}</script>
+<script src="../figure.js" defer></script>
+</head>
+<body>
+<div class="band"><header class="running-head wrap">
+  <a class="home-link" href="./">曾彥暄</a>
+  <nav aria-label="頁面">
+    <a href="research/">研究</a>
+    <a href="ask/">帶一個問題來</a>
+    <a href="about/">關於他</a>
+  </nav>
+  <a class="lang" href="../" hreflang="en" lang="en">English</a>
+</header></div>
+
+<main>
+<article class="zh" lang="zh-Hant">
+  <div class="cover"><div class="wrap">
+    <h1><span class="name">曾彥暄</span>在台中做統計。</h1>
+    <p class="fields">統計・網路推論與 AI 評測</p>
+    <p class="lead">他研究資料能把一個問題回答到哪裡，也證明它從哪裡開始答不出來。</p>
+    <p class="ways"><a href="research/">看他的研究</a> <a href="ask/">帶一個問題來</a></p>
+    <p class="imprint">台大經濟學碩士。入選 Google Antigravity for Science（2026–27）。</p>
+    
+  </div></div>
+
+  <div class="wrap">
+  <div class="part first">
+    <h2>一份學校名冊</h2>
+    <div class="with-figure">
+      <div class="stack">
+        <p class="question">想像你手上有一份學校名冊。每個學生都告訴你，自己在各班分別認識幾個人，卻沒有一個人寫下朋友的名字。你有沒有可能光看這些數目，就確定某兩個學生認識？</p>
+        
+        <p>有時候可以。圖 1 裡，每個學生都說了自己在另一班認識幾個人。光看這八個數字，兩班之間的十六對裡，有八對的答案已經定了：有些一定認識，有些一定不認識。是哪八對？</p>
+        <p>在一個四十人、八組的稀疏網路模擬裡，光是湊齊所有人的答案，平均就能確定 <a href="https://arxiv.org/abs/2611.19924">35.6%</a> 實際存在的連線。</p>
+        
+        <p>接著，他想知道模型還能多補上什麼，就拿數字還定不下來的那些配對，看模型排得好不好。</p>
+        
+      </div>
+    <figure class="game" id="figure-1" data-strings="zh">
+      <table class="roll">
+        <caption hidden>橫列是一班，直行是二班。每個學生旁邊的數字，是他在另一班認識的人數。</caption>
+        <thead>
+          <tr><td></td>
+            <th scope="col" data-name="子" data-count="3">子 <span class="says">3 個</span></th>
+            <th scope="col" data-name="丑" data-count="3">丑 <span class="says">3 個</span></th>
+            <th scope="col" data-name="寅" data-count="1">寅 <span class="says">1 個</span></th>
+            <th scope="col" data-name="卯" data-count="1">卯 <span class="says">1 個</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row" data-name="甲" data-count="3">甲 <span class="says">3 個</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="乙" data-count="3">乙 <span class="says">3 個</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="丙" data-count="1">丙 <span class="says">1 個</span></th><td></td><td></td><td></td><td></td></tr>
+          <tr><th scope="row" data-name="丁" data-count="1">丁 <span class="says">1 個</span></th><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="status" aria-live="polite">認識是互相的。點一格，表示那兩個人認識；再點一次就取消。有四種網路能讓八個數字都對上，找得到其中一種嗎？</p>
+      <div class="answer">
+        <ul class="legend">
+          <li><span class="cell" data-mark="yes"></span><span><span class="n-yes">4</span> 對一定認識</span></li>
+          <li><span class="cell" data-mark="no"></span><span><span class="n-no">4</span> 對一定不認識</span></li>
+          <li><span class="cell" data-mark="open"></span><span><span class="n-open">8</span> 對都有可能</span></li>
+        </ul>
+        <p class="reason" aria-live="polite">假設甲和子不認識。甲說有 3 個，所以一定認識丑、寅、卯。寅和卯在另一班都只認識 1 個人，就是甲。這樣乙最多只能認識子和丑，可是乙說有 3 個，對不上。所以甲和子一定認識。</p>
+        <p class="source">點任何一格，看看為什麼。</p>
+      </div>
+      <ol class="found" aria-label="找到的網路"></ol>
+      <div class="actions">
+        <button type="button" class="clear">清空</button>
+        <button type="button" class="reveal">看它們的共同點</button>
+      </div>
+      <figcaption><b>圖 1</b>　兩班各有四個學生。名字旁邊的數字，是那個學生在另一班認識的人數。改編自 <a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks</a> 的圖 1，名字是另外取的。<span>例子是 Iris 挑的，她也用窮舉核對過；互動是 Claire 做的。</span></figcaption>
+    </figure>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>論文</h2>
+    <div class="stack">
+      <ol class="papers">
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
+            <p>先找出哪些配對光看數字就能確定，再用剩下的配對來檢驗模型。</p>
+            <p class="meta">arXiv:2611.19924</p>
+            
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2609.07077">Network recovery from aggregated relational data: alignment and resolution</a></h3>
+            <p>在兩個社群的模型裡，他證明了在給定的社群組成下，符合什麼條件，才能從這些數字一致地（uniformly）還原連線機率。條件不成立時，只靠這些數字，任何方法都沒辦法一致地還原。</p>
+            <p class="meta">arXiv:2609.07077</p>
+            
+          </div></li>
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
+            <p>檢定兩組之間，除了每個人有多活躍，還有沒有別的關聯。</p>
+            <p class="meta">arXiv:2608.27599</p>
+            
+          </div></li>
+        <li><span class="year">2025</span>
+          <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
+            <p>在一個合成實驗裡，兩種方法拿到同一份名冊、同一批數字。一種比較會把實際存在的連線排在前面，另一種估背後的機率，誤差比較小。</p>
+            <p class="meta">arXiv:2501.10675</p>
+            
+          </div></li>
+        <li><span class="year">2025</span>
+          <div class="stack-s">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
+            <p>以發電廠的資料為例，介紹 inverse Gaussian 分布。</p>
+            <p class="meta">arXiv:2501.14820</p>
+            
+          </div></li>
+      </ol>
+      <p><a href="research/">每一篇誰會想讀，還有程式和資料 →</a></p>
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>帶一個問題來</h2>
+    <div class="stack">
+      <p>一份分析、一篇論文、一份問卷計畫，或 AI 給的答案，都有可能聽起來很對，其實不對。如果你不確定，或者現在只有一個問題，都可以拿來問我們。</p>
+      <ul class="questions">
+        <li>這個結果能信嗎？</li>
+        <li>我的資料，答得出這個問題嗎？</li>
+        <li>這個測驗，測到我想知道的東西了嗎？</li>
+        <li>能不能讓別人看懂為什麼，也看見為什麼值得在意？</li>
+        <li>如果我還不知道該問什麼呢？</li>
+      </ul>
+      <p><a href="ask/">我們怎麼處理一個問題</a></p>
+      
+    </div>
+  </div>
+
+  <div class="part">
+    <h2>他的背景</h2>
+    <dl class="facts">
+      <div><dt>學歷</dt><dd>台大經濟學碩士，曾取得博士候選人資格。碩士論文研究怎麼從各組的人數還原網路，現在的網路研究就是從那裡長出來的。</dd></div>
+      <div><dt>AI 評測</dt><dd>他設計和審查 AI coding agent 的評測，做過一百多份軟體和機器學習任務的結構化審查，專找聽起來很對、其實不對的答案。</dd></div>
+      <div><dt>入選</dt><dd>Google Antigravity for Science（2026–27）</dd></div>
+      <div><dt>語言</dt><dd>中文、英文、德文</dd></div>
+      <div><dt>更多</dt><dd><a href="about/">關於他</a></dd></div>
+    </dl>
+  </div>
+
+  <div class="part">
+    <h2>聯絡</h2>
+    <div class="stack">
+      <p>Email：<a href="mailto:kimozy@gmail.com">kimozy@gmail.com</a></p>
+      <ul class="links">
+        <li><a href="https://arxiv.org/a/0009-0009-3026-5126">arXiv</a></li>
+        <li><a href="https://scholar.google.com/citations?user=7Omj42AAAAAJ">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0009-3026-5126">ORCID</a></li>
+        <li><a href="https://github.com/kwt-klure/ard-reconstruction-reproducibility">GitHub 上的程式</a></li>
+      </ul>
+    </div>
+  </div>
+  </div>
+</article>
+</main>
+
+<footer class="zh"><div class="wrap">
+  <p>曾彥暄，台灣台中</p>
+</div></footer>
+</body>
+</html>
