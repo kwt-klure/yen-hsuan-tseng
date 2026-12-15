@@ -44,14 +44,14 @@
     <ol class="works">
       <li class="work">
         <h3><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
-        <p class="meta">arXiv:2612.19213</p>
+        <p class="meta">arXiv:2612.19213 · <a href="../papers/user-awareness-batch-drift-v1.7.pdf">Updated working paper</a> v1.7 · December 2026 · PDF, 40 pages</p>
         <dl><dt>For</dt><dd>People who design, audit or interpret user-awareness evaluations of language models.</dd></dl>
-        <p>When each persona runs in its own batch, a small anonymous control can't cleanly separate the persona from drift between batches. The paper re-analyzes the public data from the 2026 Transluce benchmark, shows which results survive, and specifies an interleaved design that removes additive drift between batches, so far checked offline.</p>
-        
+        <p>When each persona runs in its own batch, a small anonymous control can't cleanly separate the persona from drift between batches. The paper re-analyzes the public data from the 2026 Transluce benchmark, shows which results survive, and specifies an interleaved design that removes additive drift between batches. The updated working paper (v1.7) adds a live check of 4,608 calls to Anthropic's Messages API: prompt caching moved results by at most half a percentage point, and randomization tests found no large carryover from one prompt to the next.</p>
+
       </li>
       <li class="work">
         <h3><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
-        <p class="meta">arXiv:2611.35560</p>
+        <p class="meta">arXiv:2611.35560 · <a href="../papers/spillover-partial-ard-v2.2.3.pdf">Updated working paper</a> v2.2.3 · November 2026 · PDF, 67 pages</p>
         <dl><dt>For</dt><dd>People who estimate spillovers when only part of a network can be surveyed.</dd></dl>
         <p>When only some people answer, swapping the links of two people in the same group who didn't can leave the distribution of every observed link and count unchanged. With the conditional outcome means held fixed, the spillover slope can still flip from +2 to −2. The paper gives an exact test for when the sign stays the same across those swaps. It also studies survey designs that measure exposure directly, such as one more question about treated contacts, and the trade-off they bring under a fixed budget.</p>
         
@@ -103,9 +103,9 @@
     <div class="stack">
     <ol class="works">
       <li class="work">
-        <h3><a href="../papers/paired-fixed-benchmark-intervals-v1.2.pdf">Closed-Form Finite-Sample Confidence Intervals for Paired Multi-Rollout and Pass@k LLM Evaluations</a></h3>
+        <h3><a href="../papers/paired-fixed-benchmark-intervals-v1.3.pdf">Closed-Form Finite-Sample Confidence Intervals for Paired Multi-Rollout and Pass@k LLM Evaluations</a></h3>
         <p>For people who compare two language models on the same fixed questions, several runs each, and want error bars that hold for those questions.</p>
-        <p class="meta">v1.2 · November 2026 · PDF, 24 pages</p>
+        <p class="meta">v1.3 · December 2026 · PDF, 24 pages</p>
       </li>
       <li class="work">
         <h3><a href="../papers/ig-regression-intervals-r6.pdf">Correct Means, Misleading Intervals: An Inverse Gaussian Regression Example</a></h3>

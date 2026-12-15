@@ -44,13 +44,13 @@
     <ol class="works">
       <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
-        <p class="meta">arXiv:2612.19213</p>
+        <p class="meta">arXiv:2612.19213 · <a href="../../papers/user-awareness-batch-drift-v1.7.pdf">更新的工作稿</a> v1.7 · 2026 年 12 月 · PDF，40 頁</p>
         <dl><dt>誰會想讀</dt><dd>設計、審查或解讀語言模型 user-awareness 評測的人。</dd></dl>
-        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移；目前只在離線模擬裡驗證過。</p>
+        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移。更新的工作稿（v1.7）加上在 Anthropic Messages API 實際呼叫 4,608 次的檢驗：prompt 快取讓結果移動不到半個百分點，隨機化檢定也沒看到前一題對下一題有明顯的殘留影響。</p>
       </li>
       <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
-        <p class="meta">arXiv:2611.35560</p>
+        <p class="meta">arXiv:2611.35560 · <a href="../../papers/spillover-partial-ard-v2.2.3.pdf">更新的工作稿</a> v2.2.3 · 2026 年 11 月 · PDF，67 頁</p>
         <dl><dt>誰會想讀</dt><dd>網路裡只有一部分人能受訪，還想估計外溢效果（spillover）的人。</dd></dl>
         <p>只有一部分人受訪時，把同一組裡兩個沒受訪的人的連線互換，觀測到的連線和人數，分布可以完全不變。可是在條件平均結果固定時，外溢效果的斜率還是可能從 +2 變成 −2。這篇給了一個確切的判斷方法，看正負號在這些互換下會不會翻轉；也分析了能直接量到暴露程度的問卷設計，例如多問一題認識多少接受處理的人，還有預算固定時要取捨什麼。</p>
       </li>
@@ -99,9 +99,9 @@
     <div class="stack">
     <ol class="works">
       <li class="work">
-        <h3 lang="en"><a href="../../papers/paired-fixed-benchmark-intervals-v1.2.pdf">Closed-Form Finite-Sample Confidence Intervals for Paired Multi-Rollout and Pass@k LLM Evaluations</a></h3>
+        <h3 lang="en"><a href="../../papers/paired-fixed-benchmark-intervals-v1.3.pdf">Closed-Form Finite-Sample Confidence Intervals for Paired Multi-Rollout and Pass@k LLM Evaluations</a></h3>
         <p>給在同一份固定題目上、每題跑好幾次來比兩個語言模型，想要對這份題目站得住的誤差範圍的人。</p>
-        <p class="meta">v1.2 · 2026 年 11 月 · PDF，24 頁</p>
+        <p class="meta">v1.3 · 2026 年 12 月 · PDF，24 頁</p>
       </li>
       <li class="work">
         <h3 lang="en"><a href="../../papers/ig-regression-intervals-r6.pdf">Correct Means, Misleading Intervals: An Inverse Gaussian Regression Example</a></h3>
