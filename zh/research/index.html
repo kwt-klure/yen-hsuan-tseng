@@ -55,7 +55,7 @@
         <h3 lang="en"><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
         <p class="meta">arXiv:2612.19213 · 第 2 版 · 2026 年 12 月 · 42 頁</p>
         <dl><dt>誰會想讀</dt><dd>設計、審查或解讀語言模型 user-awareness 評測的人。</dd></dl>
-        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移。第 2 版加上在 Anthropic Messages API 實際呼叫 4,608 次的檢驗（prompt 快取讓結果移動不到半個百分點，隨機化檢定也沒看到前一題對下一題有明顯的殘留影響），也比對了 2026 年三份 user-awareness 釋出的資料，並提出一張五欄的最低報告卡。</p>
+        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移。第 2 版加上在 Anthropic Messages API 實際呼叫 4,608 次的檢驗。兩個模型裡，確認讀到快取的呼叫和文字相同的冷呼叫相比，按題平均的差都不到 0.03 個百分點，落在論文用的正負 0.5 個百分點等效界線內。另一項隨機化檢定沒看到前一題對下一題的殘留影響，但在 Haiku 上還不夠精確，排除不了增加 10 個百分點的可能。第 2 版也比對了 2026 年三份 user-awareness 釋出的資料，並提出一張五欄的最低報告卡。</p>
         
       </li>
       <li class="work">
