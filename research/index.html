@@ -46,10 +46,17 @@
     <div class="stack">
     <ol class="works">
       <li class="work">
+        <h3><a href="https://arxiv.org/abs/2612.28138">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a></h3>
+        <p class="meta">arXiv:2612.28138 · December 2026 · 18 pages</p>
+        <dl><dt>For</dt><dd>People who compare two language models on the same fixed questions, several runs each, and want error bars that hold for those questions.</dd></dl>
+        <p>Gives finite-sample confidence intervals for the difference in pass@k between two models on a fixed benchmark, for every budget k up to the number of attempts, using only per-question success counts, with separate bounds for paired draws, lost pairings and arbitrary dependence between runs.</p>
+        
+      </li>
+      <li class="work">
         <h3><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
-        <p class="meta">arXiv:2612.19213 · <a href="../papers/user-awareness-batch-drift-v1.7.pdf">Updated working paper</a> v1.7 · December 2026 · PDF, 40 pages</p>
+        <p class="meta">arXiv:2612.19213 · Version 2 · December 2026 · 42 pages</p>
         <dl><dt>For</dt><dd>People who design, audit or interpret user-awareness evaluations of language models.</dd></dl>
-        <p>When each persona runs in its own batch, a small anonymous control can't cleanly separate the persona from drift between batches. The paper re-analyzes the public data from the 2026 Transluce benchmark, shows which results survive, and specifies an interleaved design that removes additive drift between batches. The updated working paper (v1.7) adds a live check of 4,608 calls to Anthropic's Messages API: prompt caching moved results by at most half a percentage point, and randomization tests found no large carryover from one prompt to the next.</p>
+        <p>When each persona runs in its own batch, a small anonymous control can't cleanly separate the persona from drift between batches. The paper re-analyzes the public data from the 2026 Transluce benchmark, shows which results survive, and specifies an interleaved design that removes additive drift between batches. Version 2 adds a live check of 4,608 calls to Anthropic's Messages API (prompt caching moved results by at most half a percentage point, and randomization tests found no large carryover from one prompt to the next), an audit across three 2026 user-awareness releases, and a five-field minimum reporting card.</p>
 
       </li>
       <li class="work">
@@ -105,11 +112,6 @@
     <h2>Working papers</h2>
     <div class="stack">
     <ol class="works">
-      <li class="work">
-        <h3><a href="../papers/paired-fixed-benchmark-intervals-v1.4.1.pdf">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a></h3>
-        <p>For people who compare two language models on the same fixed questions, several runs each, and want error bars that hold for those questions.</p>
-        <p class="meta">v1.4.1 · December 2026 · PDF, 18 pages</p>
-      </li>
       <li class="work">
         <h3><a href="../papers/ig-regression-intervals-r6.pdf">Correct Means, Misleading Intervals: An Inverse Gaussian Regression Example</a></h3>
         <p>For teachers who want students to see that correct means and good overall coverage can still leave one group with poor intervals.</p>

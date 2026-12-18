@@ -45,10 +45,18 @@
     <div class="stack">
     <ol class="works">
       <li class="work">
+        <h3 lang="en"><a href="https://arxiv.org/abs/2612.28138">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a></h3>
+        <p class="meta">arXiv:2612.28138 · 2026 年 12 月 · 18 頁</p>
+        <dl><dt>誰會想讀</dt><dd>在同一份固定題目上、每題跑好幾次來比兩個語言模型，想要對這份題目站得住的誤差範圍的人。</dd></dl>
+        <p>在固定題庫上比較兩個模型時，對每個嘗試次數 k 給出 pass@k 差異的有限樣本信賴區間；只用每題的成功次數，並分別處理成對抽樣、配對遺失，以及兩邊跑次之間任意相依的情況。</p>
+        
+      </li>
+      <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
-        <p class="meta">arXiv:2612.19213 · <a href="../../papers/user-awareness-batch-drift-v1.7.pdf">更新的工作稿</a> v1.7 · 2026 年 12 月 · PDF，40 頁</p>
+        <p class="meta">arXiv:2612.19213 · 第 2 版 · 2026 年 12 月 · 42 頁</p>
         <dl><dt>誰會想讀</dt><dd>設計、審查或解讀語言模型 user-awareness 評測的人。</dd></dl>
-        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移。更新的工作稿（v1.7）加上在 Anthropic Messages API 實際呼叫 4,608 次的檢驗：prompt 快取讓結果移動不到半個百分點，隨機化檢定也沒看到前一題對下一題有明顯的殘留影響。</p>
+        <p>不同身分分批跑，再拿一小組匿名題當對照，很難分清楚是身分的影響，還是批次之間的變化。這篇重新分析 2026 年 Transluce 公開的資料，看哪些結果還站得住，並提出把各組交錯著跑的設計，消掉批次之間加法型的漂移。第 2 版加上在 Anthropic Messages API 實際呼叫 4,608 次的檢驗（prompt 快取讓結果移動不到半個百分點，隨機化檢定也沒看到前一題對下一題有明顯的殘留影響），也比對了 2026 年三份 user-awareness 釋出的資料，並提出一張五欄的最低報告卡。</p>
+        
       </li>
       <li class="work">
         <h3 lang="en"><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
@@ -100,11 +108,6 @@
     <h2>工作稿</h2>
     <div class="stack">
     <ol class="works">
-      <li class="work">
-        <h3 lang="en"><a href="../../papers/paired-fixed-benchmark-intervals-v1.4.1.pdf">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a></h3>
-        <p>給在同一份固定題目上、每題跑好幾次來比兩個語言模型，想要對這份題目站得住的誤差範圍的人。</p>
-        <p class="meta">v1.4.1 · 2026 年 12 月 · PDF，18 頁</p>
-      </li>
       <li class="work">
         <h3 lang="en"><a href="../../papers/ig-regression-intervals-r6.pdf">Correct Means, Misleading Intervals: An Inverse Gaussian Regression Example</a></h3>
         <p>給想讓學生看到「平均都對、整體涵蓋率也夠，某一組的區間還是會出錯」的老師。</p>
