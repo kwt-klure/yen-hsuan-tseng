@@ -16,8 +16,18 @@
 <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<style>
+.line-head{font-size:.95rem;color:var(--soft);font-weight:400;letter-spacing:.02em;margin-top:.4rem}
+.zh .line-head{font-size:.9rem}
+.overlap{background:var(--sheet);border:1px solid var(--line);padding:1.3rem;display:grid;gap:1rem;min-width:0;scroll-margin-top:1.5rem}
+.overlap p{font-size:.95rem}
+.zh .overlap p{font-size:1rem}
+.zh .overlap figcaption{font-size:.9rem}
+.js .overlap-static{display:none}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yen-hsuan Tseng", "alternateName": "曾彥暄", "jobTitle": "Statistician", "url": "https://kwt-klure.github.io/yen-hsuan-tseng/", "address": {"@type": "PostalAddress", "addressLocality": "Taichung", "addressCountry": "TW"}, "sameAs": ["https://orcid.org/0009-0009-3026-5126", "https://scholar.google.com/citations?user=7Omj42AAAAAJ", "https://arxiv.org/a/0009-0009-3026-5126"]}}</script>
 <script src="figure.js" defer></script>
+<script src="overlap.js" defer></script>
 </head>
 <body>
 <div class="band"><header class="running-head wrap">
@@ -92,53 +102,59 @@
   </div>
 
   <div class="part">
-    <h2>Papers</h2>
+    <h2>Did they get the same half right?</h2>
+    <div class="with-figure">
+      <div class="stack">
+        <p class="question">Two models take the same ten-question test. Each gets five right. Must there be a question that both of them got wrong?</p>
+        <p>Make a guess, then move the answers around in Figure 2. The two scores never change.</p>
+        <p>His paper on <a href="https://arxiv.org/abs/2612.28138">intervals for pass@k differences</a> opens with the same picture at a larger scale. Two models each solve 500 of the same 1,000 questions on a single attempt. The questions are held fixed; what is random is each new attempt, with the two models run independently. If they solved the same 500, the paper&rsquo;s 95% interval for the difference between them is 0.82 percentage points wide. If they solved complementary halves, it is 18.29 points wide. The two totals are identical both times. Only the question-by-question record tells the cases apart.</p>
+      </div>
+    <figure class="overlap" id="figure-2" data-strings="en">
+      <div class="overlap-guess"><p>Your guess:</p></div>
+      <div class="overlap-stage"></div>
+      <div class="overlap-after">
+        <p><b>If only the two totals had been saved, could you still tell?</b></p>
+        <p>No. 5/10 and 5/10 fit every position of the slider. Telling them apart takes a record of who got each question right.</p>
+      </div>
+      <p class="overlap-static">With both scores at 5/10, the two models may have missed the same five questions, or no question in common at all. The scores alone can&rsquo;t say which.</p>
+      <figcaption><b>Figure 2.</b> Ten questions, two models, five right each. Filled circles are right answers; red squares mark questions both models got wrong. Scaled down from the opening example of <a href="https://arxiv.org/abs/2612.28138">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a>. <span>Claire made it interactive.</span></figcaption>
+    </figure>
+    </div>
+  </div>
+  <div class="part">
+    <h2>Selected papers</h2>
     <div class="stack">
+      <h3 class="line-head">Network inference from count data</h3>
       <ol class="papers">
         <li><span class="year">2026</span>
           <div class="stack-s">
-            <h3><a href="https://arxiv.org/abs/2611.35560">Spillover Inference from Partial Aggregated Relational Data: Identification Boundaries, Polynomial-Time Certification, Survey Design, and Reporting Asymmetry</a></h3>
-            <p>When only some people answer, swapping the links of two people in the same group who didn't answer can leave the distribution of every observed link and count unchanged, yet flip the spillover slope from +2 to −2. The paper gives an exact test for when the sign stays the same across those swaps.</p>
-            <p class="meta">arXiv:2611.35560</p>
-
-          </div></li>
-        <li><span class="year">2026</span>
-          <div class="stack-s">
             <h3><a href="https://arxiv.org/abs/2611.19924">Count Constraints and Conditional Benchmarks for Roster-Based Network Reconstruction</a></h3>
-            <p>Before giving a model credit for reconstructing a network, he asks how much of the answer the questionnaire has already supplied.</p>
+            <p>Before giving a model credit for reconstructing a network, he asks how much of the answer the questionnaire has already supplied. Figure 1 comes from this paper.</p>
             <p class="meta">arXiv:2611.19924. Under review at Network Science.</p>
-            
           </div></li>
         <li><span class="year">2026</span>
           <div class="stack-s">
             <h3><a href="https://arxiv.org/abs/2609.07077">Identifiable link probabilities from aggregated relational data: when does one network suffice?</a></h3>
-            <p>Even when the joint distribution of the counts identifies every pair's link probability, one network may not be enough to estimate those probabilities consistently. In a model with two equally sized communities, he proved exactly when it is, uniformly over community assignments with the given group imbalances. When that condition fails, no method can do it from the counts alone.</p>
+            <p>Even when the counts identify every pair&rsquo;s link probability, one network may not be enough to estimate those probabilities consistently. In a model with two equally sized communities, he proved exactly when it is.</p>
             <p class="meta">arXiv:2609.07077</p>
-            
+          </div></li>
+      </ol>
+      <h3 class="line-head">Statistics of AI evaluation</h3>
+      <ol class="papers">
+        <li><span class="year">2026</span>
+          <div class="stack-s">
+            <h3><a href="https://arxiv.org/abs/2612.28138">Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks</a></h3>
+            <p>Two language models answer the same fixed set of questions, several attempts each. Using only how many times each question was solved, the paper gives a finite-sample confidence interval for the difference in pass@k at every budget. Figure 2 is its first example, made small.</p>
+            <p class="meta">arXiv:2612.28138</p>
           </div></li>
         <li><span class="year">2026</span>
           <div class="stack-s">
-            <h3><a href="https://arxiv.org/abs/2608.27599">Activity-Conditioned Residual Association from Aggregated Relational Data</a></h3>
-            <p>A test of whether two groups are linked by more than how active each person is. It compares respondents with the same total.</p>
-            <p class="meta">arXiv:2608.27599</p>
-            
-          </div></li>
-        <li><span class="year">2025</span>
-          <div class="stack-s">
-            <h3><a href="https://arxiv.org/abs/2501.10675">Recovering Unobserved Network Links from Aggregated Relational Data: Bayesian Latent Surface Modeling and Penalized Regression</a></h3>
-            <p>In a synthetic experiment, two methods got the same roster and the same counts. One ranked the ties that existed better. The other had lower error for the probabilities behind them.</p>
-            <p class="meta">arXiv:2501.10675</p>
-            
-          </div></li>
-        <li><span class="year">2025</span>
-          <div class="stack-s">
-            <h3><a href="https://arxiv.org/abs/2501.14820">Inverse Gaussian Distribution, Introduction and Applications: Comprehensive Analysis of Power Plant Performance: A Study of Combined Cycle and Nuclear Power Plant</a></h3>
-            <p>An introduction to the inverse Gaussian distribution, using power-plant data as an example.</p>
-            <p class="meta">arXiv:2501.14820</p>
-            
+            <h3><a href="https://arxiv.org/abs/2612.19213">Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits</a></h3>
+            <p>A re-analysis of a public audit of whether models answer differently depending on who is asking. When each group runs in its own batch with one 100-question anonymous control, that control is too small to detect moderate drift between batches and too noisy to subtract it cleanly. The paper proposes interleaving the groups within blocks instead.</p>
+            <p class="meta">arXiv:2612.19213</p>
           </div></li>
       </ol>
-      <p><a href="research/">Who each paper is for, with code and data →</a></p>
+      <p><a href="research/">All papers, with who each is for, code and data &rarr;</a></p>
     </div>
   </div>
 
